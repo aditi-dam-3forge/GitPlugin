@@ -61,6 +61,15 @@
           "width":100
         },
         {
+          "id":"tEST",
+          "pos":7,
+          "precision":0,
+          "title":"TEST",
+          "type":"text",
+          "value":"\"TEST\"",
+          "width":57
+        },
+        {
           "id":"D",
           "width":100
         },
