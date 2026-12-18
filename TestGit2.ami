@@ -53,8 +53,16 @@
           "width":80
         },
         {
-          "id":"TableName",
+          "id":"TableName2",
           "pos":6,
+          "title":"Copy Of Table Name",
+          "type":"text",
+          "value":"TableName",
+          "width":131
+        },
+        {
+          "id":"TableName",
+          "pos":7,
           "title":"Table Name",
           "type":"text",
           "value":"TableName",
@@ -120,16 +128,16 @@
           "type":"String"
         },
         {
+          "name":"TableName",
+          "type":"String"
+        },
+        {
           "name":"NoNull",
           "type":"Boolean"
         },
         {
           "name":"Position",
           "type":"Integer"
-        },
-        {
-          "name":"TableName",
-          "type":"String"
         },
         {
           "name":"Options",
