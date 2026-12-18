@@ -1,4 +1,20 @@
 {
+  "amiscript":[
+    "{\n",
+    "  \n",
+    "\n",
+    "  String getClause() {\n",
+    "    String s = session.getValue(\"whereClause\");\n",
+    "    return s;\n",
+    "  }\n",
+    "}"
+  ],
+  "callbacks":[
+    {
+      "amiscript":"session.alert(\"WELCOME\");",
+      "name":"onStartupComplete"
+    }
+  ],
   "datamodels":[
     {
       "callbacks":[
@@ -57,6 +73,100 @@
   "fileVersion":6,
   "panels":[
     {
+      "fields":[
+        {
+          "height":20,
+          "id":"select",
+          "label":"Select",
+          "left":100,
+          "options":[
+          ],
+          "top":140,
+          "type":"select",
+          "width":200,
+          "zindex":1
+        },
+        {
+          "callbacks":[
+            {
+              "amiscript":[
+                "String tableName = this.getValue();\n",
+                "PNL1.setCurrentWhere(\"TableName == \\\"${tableName}\\\"\");\n",
+                "\n",
+                "\n",
+                "\n"
+              ],
+              "linkedVariables":[
+                {
+                  "ari":"PANEL:PNL1",
+                  "varName":"PNL1"
+                }
+              ],
+              "name":"onEnterKey"
+            }
+          ],
+          "height":40,
+          "id":"textarea",
+          "label":"Text Area",
+          "left":100,
+          "top":240,
+          "type":"text",
+          "width":200,
+          "zindex":2
+        }
+      ],
+      "id":"Html1",
+      "labelWidth":100,
+      "snap":20,
+      "type":"form"
+    },
+    {
+      "columns":[
+        {
+          "id":"totalPosition",
+          "pos":1,
+          "precision":0,
+          "title":"Total Position",
+          "type":"numeric",
+          "value":"sum(Position)",
+          "width":100
+        }
+      ],
+      "groupings":[
+        {
+          "help":"TableName",
+          "id":"tableName",
+          "isLeaf":false,
+          "value":"TableName"
+        }
+      ],
+      "id":"PNL1",
+      "rtSources":[
+        "FEED:__COLUMN"
+      ],
+      "title":"__COLUMN",
+      "treeWidth":200,
+      "type":"realtimetree",
+      "upid":"Treegrid1",
+      "varTypes":[
+        {
+          "name":"Position",
+          "type":"Integer"
+        },
+        {
+          "name":"TableName",
+          "type":"String"
+        }
+      ],
+      "whereFilter":"false"
+    },
+    {
+      "callbacks":[
+        {
+          "amiscript":"session.alert(\"HI\");",
+          "name":"onSelected"
+        }
+      ],
       "columns":[
         {
           "id":"TableName",
@@ -173,6 +283,28 @@
       "top":60,
       "width":1024,
       "zindex":1
+    },
+    {
+      "child":"PNL1",
+      "height":508,
+      "id":"Window_2",
+      "left":160,
+      "state":"flt",
+      "title":"Window - 2",
+      "top":180,
+      "width":1024,
+      "zindex":2
+    },
+    {
+      "child":"Html1",
+      "height":508,
+      "id":"Window_3",
+      "left":280,
+      "state":"flt",
+      "title":"Window - 3",
+      "top":300,
+      "width":1024,
+      "zindex":3
     }
   ]
 }
