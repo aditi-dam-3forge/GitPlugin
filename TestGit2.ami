@@ -61,8 +61,16 @@
           "width":131
         },
         {
-          "id":"TableName",
+          "id":"TableName3",
           "pos":7,
+          "title":"Copy Of Table Name",
+          "type":"text",
+          "value":"TableName",
+          "width":131
+        },
+        {
+          "id":"TableName",
+          "pos":8,
           "title":"Table Name",
           "type":"text",
           "value":"TableName",
