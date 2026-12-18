@@ -1,0 +1,27 @@
+{
+  "fileVersion":6,
+  "panels":[
+    {
+      "id":"Blank1",
+      "type":"blank"
+    }
+  ],
+  "styles":[
+    {
+      "pt":"KEYSTONE"
+    }
+  ],
+  "windows":[
+    {
+      "child":"Blank1",
+      "height":508,
+      "id":"Window",
+      "left":40,
+      "state":"flt",
+      "title":"Window",
+      "top":60,
+      "width":1024,
+      "zindex":1
+    }
+  ]
+}
